@@ -1,0 +1,118 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('https://english.cdn.zeenews.com/sites/default/files/2024/09/28/1527262-image-2.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: blur(4px);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chat-container {
+  width: 95%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+}
+
+.chat-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.chat-header h2 {
+  margin: 0;
+  color: #d63384;
+  font-size: 28px;
+}
+
+.chat-header p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.chat-messages {
+  height: 300px;
+  overflow-y: auto;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  scroll-behavior: smooth;
+}
+
+.chat-input {
+  display: flex;
+  margin-top: 15px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px 0 0 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 16px;
+}
+
+.chat-input button {
+  padding: 12px 16px;
+  border: none;
+  background-color: #d63384;
+  color: white;
+  font-size: 18px;
+  border-radius: 0 10px 10px 0;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.chat-input button:hover {
+  background-color: #b3276b;
+}
+
+.user {
+  align-self: flex-end;
+  background-color: #ffebf2;
+  padding: 10px 14px;
+  border-radius: 20px 20px 0 20px;
+  max-width: 80%;
+  font-size: 15px;
+  color: #333;
+}
+
+.bot {
+  align-self: flex-start;
+  background-color: #e6f7ff;
+  padding: 10px 14px;
+  border-radius: 20px 20px 20px 0;
+  max-width: 80%;
+  font-size: 15px;
+  color: #222;
+}
+
+.option-btn {
+  align-self: flex-start;
+  background-color: #6f42c1;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 4px 4px 0 0;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s;
+}
+
+.option-btn:hover {
+  background-color: #5a32a3;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
